@@ -1,25 +1,25 @@
 # Important Announcement for the Oracle Terraform Provider v2.0.0 release
 Effective immediately, all the Oracle Bare Metal Cloud (OBMC) technologies and services are renamed to Oracle Cloud Infrastructure (OCI).
 
-The V2.0.0 release (to go out on September 13th) will require you to make changes to your configuration files and state file.
+The [V2.0.0 release](https://github.com/oracle/terraform-provider-oci/releases/tag/v2.0.0) will require you to make changes to your configuration files and state file.
 
 You can still use previous versions of the provider without modifying the configuration files and state file.
 
 ## Migration tool
-As part of the release on September 13th, a migration tool will be supplied that will help you update your terraform plans and state files to work with the new version of the provider.
+As part of the release on September 13th, a migration tool will be supplied that will help you update your terraform plans and state files to work with the new version of the provider. This can be found on the [V2.0.0 release page](https://github.com/oracle/terraform-provider-oci/releases/tag/v2.0.0) in the oci-tool.zip file. If you would like to review the source and potentially build your own migration tool, the files can be found [here](https://github.com/oracle/terraform-provider-oci/tree/master/tools/oci-tool). A readme on using the tool is also in that directory.
+
 The changes in this release affect all our current Terraform Provider users.
 You will be able to run this tool against a plan directory and it will:
 - Transform all the "baremetal" references in .tf and .tfstate files to the new "oci" provider name.
 - Detect and modify provider blocks that do not specify a region to explicitly use "us-phoenix-1".
 
-On September 13th this document will be updated with a link to the tool.
 Alternatively, you can make the changes manually.
 
 ## Provider Name Change
 The provider name changes from "baremetal" to "oci". You need to update your Terraform configuration files.
 
 ```
-Provider “oci" {
+Provider "oci" {
 	  region = "us-ashburn-1"
 	  tenancy_ocid = "${var.tenancy_ocid}"
 	  user_ocid = "${var.user_ocid}"
@@ -45,9 +45,17 @@ providers {
 Change the path in your /.terraformrc file to:
 ```
 providers {
-  oci = "~/.terraform.d/plugins/terraform-provider-oci"
+  oci = "~/.terraform.d/plugins/terraform-provider-oci_v2.0.0"
 }
 ```
+Alternatively you can reference both providers at the same time:
+```
+providers {
+  baremetal = "~/.terraform.d/plugins/terraform-provider-baremetal"
+  oci = "~/.terraform.d/plugins/terraform-provider-oci_v2.0.0"
+}
+```
+
 
 ### On Windows
 Copy the unpacked provider into the following directory:
