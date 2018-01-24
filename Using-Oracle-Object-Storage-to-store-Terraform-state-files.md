@@ -4,11 +4,23 @@ You can store Terraform state files in the Oracle Cloud Infrastructure (OCI) Obj
 
 Pre-authenticated requests provide a way to let users access a bucket or an object in OCI without having their own credentials. Create a Pre-Authenticated Request with read write permissions to an object where you will store the terraform state file.
 
-There are two ways of creating a Pre-Aunthenticated request. You can do this through the console UI or through the CLI.
+There are two ways of creating a Pre-Authenticated request. You can do this through the console UI or the CLI.
 
-On the console, navigate to Object Storage, select a bucket or an object, then click on "Create a Pre-Aunthenticated Request. The object name and expiration time are required to successfully complete this operation. The object name is usually the name of the tf state file. Once this operation is complete, it will return a URL that needs to be saved.
+On the console, navigate to Object Storage, select a bucket or an object, then click on "Create a Pre-Authenticated Request. The object name and expiration time are required to successfully complete this operation. The object name is usually the name of the tf state file. Once this operation is complete, it will return a URL that needs to be saved.
 
-To further enhance the security of your pre-aunthenticated request you can select a shorter expiration time. Please note that although this practice tightens security, you will be required to generate a new pre-aunthenticated request and replace the output URL in your configuration files each time the request expires.
+Please refer screenshots below on how to do this through the console.
+
+
+                                        
+<img src ="https://raw.githubusercontent.com/wiki/oracle/terraform-provider-oci/assets/CreatingPARonObject.png" width="700" height ="200">
+
+                                                                   
+
+<img src ="https://raw.githubusercontent.com/wiki/oracle/terraform-provider-oci/assets/PARrequetParameters.png" width="700" height="400">
+
+
+
+To further enhance the security of your pre-authenticated request you can select a shorter expiration time. Please note that although this practice tightens security, you will be required to generate a new pre-authenticated request and replace the output URL in your configuration files each time the request expires.
 
 
 This URL will be in the following form https://prefix/my-access-uri
