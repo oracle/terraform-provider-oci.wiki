@@ -1,4 +1,3 @@
-# Backlog
 This backlog is used to acknowledge and provide updates for community-requested enhancements from Github.
 
 These can be feature requests or improvements that address configurability, missing use cases, troubleshooting, and other known issues.
