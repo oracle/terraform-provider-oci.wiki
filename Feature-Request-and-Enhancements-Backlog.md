@@ -15,6 +15,8 @@ Add support for managing DNS records | [417](https://github.com/oracle/terraform
 
 Enhancement | Github Issue # | Status
 --- | --- | ---
+Importing resources from BMCS | [70](https://github.com/oracle/terraform-provider-oci/issues/70) |
+Include checksums in release files | [143](https://github.com/oracle/terraform-provider-oci/issues/143) |
 Improve plan command to check limits are not exceeded in OCI. | [241](https://github.com/oracle/terraform-provider-oci/issues/241) |
 Individual resource data sources needed | [256](https://github.com/oracle/terraform-provider-oci/issues/256) |
 Allow creating a route rule pointing to private IP in the same subnet | [270](https://github.com/oracle/terraform-provider-oci/issues/270) |
