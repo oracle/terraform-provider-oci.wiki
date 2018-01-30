@@ -1,4 +1,4 @@
-Welcome to the terraform-provider-baremetal wiki!
+Welcome to the terraform-provider-oci wiki!
 
 ### Pages
 [[Oracle-Terraform-Provider-Name-Change]]
