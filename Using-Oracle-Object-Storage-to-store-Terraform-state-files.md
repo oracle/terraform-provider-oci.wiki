@@ -69,6 +69,8 @@ Example in terraform config:
 `{ `
 `address = "https://objectstorage.us-phoenix-1.oraclecloud.com/<my-access-uri>"}`
 
+  `update_method = "PUT"` 
+
 `}`
 
 Please note the region in the above URL can be different from Phoenix depending upon your region. 
