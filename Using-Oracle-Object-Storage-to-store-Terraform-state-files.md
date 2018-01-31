@@ -67,9 +67,9 @@ Example in terraform config:
 `backend "http"`
 
 `{ `
-`address = "https://objectstorage.us-phoenix-1.oraclecloud.com/<my-access-uri>"}`
+`address = "https://objectstorage.us-phoenix-1.oraclecloud.com/<my-access-uri>"  update_method = "PUT" }`
 
-  `update_method = "PUT"` 
+  
 
 `}`
 
