@@ -62,17 +62,14 @@ Additionally, the access uri to use in terraform config should be of the form :
 
 Example in terraform config:
 
-`terraform {`
-
-`backend "http"`
-
-`{ `
-`address = "https://objectstorage.us-phoenix-1.oraclecloud.com/<my-access-uri>"  update_method = "PUT" }`
-
-  
-
-`}`
-
+```hcl
+terraform {
+  backend "http" { 
+    address       = "https://objectstorage.us-phoenix-1.oraclecloud.com/<my-access-uri>"  
+    update_method = "PUT" 
+  }
+}
+```
 Please note the region in the above URL can be different from Phoenix depending upon your region. 
 
 ### 4. Initialize Terraform again and apply
